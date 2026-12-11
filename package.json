@@ -1,8 +1,13 @@
 {
-  "name": "template",
-  "version": "0.0.1",
+  "name": "starlight-gatherer-waline",
+  "version": "1.0.0",
   "private": true,
+  "description": "Waline comment server for the Starlight Gatherer message wall, with LLM moderation",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  },
   "dependencies": {
-    "@waline/vercel": "latest"
+    "@waline/vercel": "latest",
+    "waline-plugin-llm-reviewer": "latest"
   }
 }
